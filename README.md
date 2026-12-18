@@ -5,11 +5,11 @@ Most of this stuff is useless, some of it is pointless all is made in good fun.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7](https://github.com/jvzantvoort/admingui/pull/7) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
-2. 🎉 Merged PR [#6](https://github.com/jvzantvoort/admingui/pull/6) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
-3. 💪 Opened PR [#7](https://github.com/jvzantvoort/admingui/pull/7) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
-4. 💪 Opened PR [#6](https://github.com/jvzantvoort/admingui/pull/6) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
-5. 🎉 Merged PR [#5](https://github.com/jvzantvoort/admingui/pull/5) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
+1. 💪 Opened PR [#10](https://github.com/jvzantvoort/admingui/pull/10) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
+2. 🎉 Merged PR [#9](https://github.com/jvzantvoort/admingui/pull/9) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
+3. 🎉 Merged PR [#8](https://github.com/jvzantvoort/admingui/pull/8) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
+4. 💪 Opened PR [#9](https://github.com/jvzantvoort/admingui/pull/9) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
+5. 💪 Opened PR [#8](https://github.com/jvzantvoort/admingui/pull/8) in [jvzantvoort/admingui](https://github.com/jvzantvoort/admingui)
 <!--END_SECTION:activity-->
 
 ---
