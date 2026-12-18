@@ -5,11 +5,11 @@ Most of this stuff is useless, some of it is pointless all is made in good fun.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#4](https://github.com/jvzantvoort/git-ci/pull/4) in [jvzantvoort/git-ci](https://github.com/jvzantvoort/git-ci)
-2. 💪 Opened PR [#4](https://github.com/jvzantvoort/git-ci/pull/4) in [jvzantvoort/git-ci](https://github.com/jvzantvoort/git-ci)
-3. 🚀 Published release [v1.6.0](https://github.com/jvzantvoort/jdc-execution-engine/releases/tag/v1.6.0) in [jvzantvoort/jdc-execution-engine](https://github.com/jvzantvoort/jdc-execution-engine)
-4. 🎉 Merged PR [#11](https://github.com/jvzantvoort/jdc-execution-engine/pull/11) in [jvzantvoort/jdc-execution-engine](https://github.com/jvzantvoort/jdc-execution-engine)
-5. 💪 Opened PR [#11](https://github.com/jvzantvoort/jdc-execution-engine/pull/11) in [jvzantvoort/jdc-execution-engine](https://github.com/jvzantvoort/jdc-execution-engine)
+1. 🎉 Merged PR [#44](https://github.com/jvzantvoort/vimtmpl/pull/44) in [jvzantvoort/vimtmpl](https://github.com/jvzantvoort/vimtmpl)
+2. ℹ️ Assigned PR [#44](https://github.com/jvzantvoort/vimtmpl/pull/44) in [jvzantvoort/vimtmpl](https://github.com/jvzantvoort/vimtmpl)
+3. ℹ️ Assigned PR [#43](https://github.com/jvzantvoort/vimtmpl/pull/43) in [jvzantvoort/vimtmpl](https://github.com/jvzantvoort/vimtmpl)
+4. 💪 Opened PR [#44](https://github.com/jvzantvoort/vimtmpl/pull/44) in [jvzantvoort/vimtmpl](https://github.com/jvzantvoort/vimtmpl)
+5. 🎉 Merged PR [#4](https://github.com/jvzantvoort/git-ci/pull/4) in [jvzantvoort/git-ci](https://github.com/jvzantvoort/git-ci)
 <!--END_SECTION:activity-->
 
 ---
