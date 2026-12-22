@@ -5,11 +5,11 @@ Most of this stuff is useless, some of it is pointless all is made in good fun.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Desktop GUI, security checks and dependency updates](https://github.com/jvzantvoort/tmux-project/releases/tag/tmux-project-0.20.0) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-2. ❌ Closed PR [#91](https://github.com/jvzantvoort/tmux-project/pull/91) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-3. 🗣 Commented on [#91](https://github.com/jvzantvoort/tmux-project/pull/91#issuecomment-7947575572) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-4. 🎉 Merged PR [#97](https://github.com/jvzantvoort/tmux-project/pull/97) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-5. 💪 Opened PR [#97](https://github.com/jvzantvoort/tmux-project/pull/97) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+1. 🎉 Merged PR [#100](https://github.com/jvzantvoort/tmux-project/pull/100) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+2. 💪 Opened PR [#100](https://github.com/jvzantvoort/tmux-project/pull/100) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+3. 🚀 Published release [Build the GUI by default with build.sh](https://github.com/jvzantvoort/tmux-project/releases/tag/tmux-project-0.20.1) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+4. 🎉 Merged PR [#98](https://github.com/jvzantvoort/tmux-project/pull/98) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+5. 🎉 Merged PR [#99](https://github.com/jvzantvoort/tmux-project/pull/99) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
 <!--END_SECTION:activity-->
 
 ---
