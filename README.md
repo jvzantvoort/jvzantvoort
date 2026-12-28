@@ -5,11 +5,11 @@ Most of this stuff is useless, some of it is pointless all is made in good fun.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#34](https://github.com/jvzantvoort/gogalaxy/pull/34) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
-2. 💪 Opened PR [#34](https://github.com/jvzantvoort/gogalaxy/pull/34) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
-3. 🎉 Merged PR [#33](https://github.com/jvzantvoort/gogalaxy/pull/33) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
-4. 💪 Opened PR [#33](https://github.com/jvzantvoort/gogalaxy/pull/33) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
-5. 🎉 Merged PR [#31](https://github.com/jvzantvoort/gogalaxy/pull/31) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
+1. 🎉 Merged PR [#35](https://github.com/jvzantvoort/gogalaxy/pull/35) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
+2. 💪 Opened PR [#35](https://github.com/jvzantvoort/gogalaxy/pull/35) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
+3. 🎉 Merged PR [#34](https://github.com/jvzantvoort/gogalaxy/pull/34) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
+4. 💪 Opened PR [#34](https://github.com/jvzantvoort/gogalaxy/pull/34) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
+5. 🎉 Merged PR [#33](https://github.com/jvzantvoort/gogalaxy/pull/33) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
 <!--END_SECTION:activity-->
 
 ---
