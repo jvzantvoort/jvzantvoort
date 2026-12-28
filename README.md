@@ -5,11 +5,11 @@ Most of this stuff is useless, some of it is pointless all is made in good fun.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#101](https://github.com/jvzantvoort/tmux-project/pull/101) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-2. 💪 Opened PR [#101](https://github.com/jvzantvoort/tmux-project/pull/101) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-3. 🚀 Published release [Desktop GUI in the release binaries](https://github.com/jvzantvoort/tmux-project/releases/tag/tmux-project-0.21.0) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-4. 🎉 Merged PR [#100](https://github.com/jvzantvoort/tmux-project/pull/100) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-5. 💪 Opened PR [#100](https://github.com/jvzantvoort/tmux-project/pull/100) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+1. 🎉 Merged PR [#14](https://github.com/jvzantvoort/gogalaxy/pull/14) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
+2. 💪 Opened PR [#14](https://github.com/jvzantvoort/gogalaxy/pull/14) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
+3. 🎉 Merged PR [#12](https://github.com/jvzantvoort/gogalaxy/pull/12) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
+4. 💪 Opened PR [#12](https://github.com/jvzantvoort/gogalaxy/pull/12) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
+5. 🎉 Merged PR [#10](https://github.com/jvzantvoort/gogalaxy/pull/10) in [jvzantvoort/gogalaxy](https://github.com/jvzantvoort/gogalaxy)
 <!--END_SECTION:activity-->
 
 ---
