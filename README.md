@@ -5,11 +5,11 @@ Most of this stuff is useless, some of it is pointless all is made in good fun.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#111](https://github.com/jvzantvoort/tmux-project/pull/111) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-2. 💪 Opened PR [#111](https://github.com/jvzantvoort/tmux-project/pull/111) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-3. 🚀 Published release [Stable 1.x release](https://github.com/jvzantvoort/tmux-project/releases/tag/tmux-project-1.0.0) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-4. 🎉 Merged PR [#106](https://github.com/jvzantvoort/tmux-project/pull/106) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
-5. 🎉 Merged PR [#110](https://github.com/jvzantvoort/tmux-project/pull/110) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+1. 🚀 Published release [Projects as workspaces](https://github.com/jvzantvoort/tmux-project/releases/tag/tmux-project-2.0.0) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+2. 🎉 Merged PR [#112](https://github.com/jvzantvoort/tmux-project/pull/112) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+3. 💪 Opened PR [#112](https://github.com/jvzantvoort/tmux-project/pull/112) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+4. 🎉 Merged PR [#111](https://github.com/jvzantvoort/tmux-project/pull/111) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
+5. 💪 Opened PR [#111](https://github.com/jvzantvoort/tmux-project/pull/111) in [jvzantvoort/tmux-project](https://github.com/jvzantvoort/tmux-project)
 <!--END_SECTION:activity-->
 
 ---
